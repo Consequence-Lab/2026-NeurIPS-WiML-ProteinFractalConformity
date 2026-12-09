@@ -1,0 +1,76 @@
+pdb_id,entity_id,target_id,path,chain,resolution,protein_description,pdb_classification,source_organism
+1DJS,1,1DJS_1,protein_structure_data/1djs.cif,A,2.4,PROTEIN (FIBROBLAST GROWTH FACTOR RECEPTOR 2),HORMONE/GROWTH FACTOR/RECEPTOR,Homo sapiens
+1IHC,1,1IHC_1,protein_structure_data/1ihc.cif,A,1.9,Gephyrin,CONTRACTILE PROTEIN,Rattus norvegicus
+1KK8,2,1KK8_2,protein_structure_data/1kk8.cif,B,2.3,"Myosin Regulatory Light Chain, Striated adductor muscle",CONTRACTILE PROTEIN,Argopecten irradians
+1K7K,1,1K7K_1,protein_structure_data/1k7k.cif,A,1.5,Hypothetical protein yggV,"STRUCTURAL GENOMICS, UNKNOWN FUNCTION",Escherichia coli
+1C7K,1,1C7K_1,protein_structure_data/1c7k.cif,A,1.0,ZINC ENDOPROTEASE,HYDROLASE,Streptomyces caespitosus
+1GPP,1,1GPP_1,protein_structure_data/1gpp.cif,A,1.35,ENDONUCLEASE PI-SCEI,ENDONUCLEASE,SACCHAROMYCES CEREVISIAE
+1FYE,1,1FYE_1,protein_structure_data/1fye.cif,A,1.2,ASPARTYL DIPEPTIDASE,HYDROLASE,Salmonella typhimurium
+1JW9,1,1JW9_1,protein_structure_data/1jw9.cif,B,1.7,MOLYBDOPTERIN BIOSYNTHESIS MOEB PROTEIN,LIGASE,Escherichia coli
+1C3H,1,1C3H_1,protein_structure_data/1c3h.cif,A,2.1,30 KD ADIPOCYTE COMPLEMENT-RELATED PROTEIN PRECURSOR,SIGNALING PROTEIN,Mus musculus
+1IVL,1,1IVL_1,protein_structure_data/1ivl.cif,A,2.17,IGG-KAPPA M29B FV (LIGHT CHAIN),IMMUNOGLOBULIN,Mus musculus
+1A1G,3,1A1G_3,protein_structure_data/1a1g.cif,A,1.9,DSNR ZINC FINGER PEPTIDE,TRANSCRIPTION/DNA,Mus musculus
+1FM2,1,1FM2_1,protein_structure_data/1fm2.cif,A,2.0,GLUTARYL 7-AMINOCEPHALOSPORANIC ACID ACYLASE,HYDROLASE,Brevundimonas diminuta
+150L,1,150L_1,protein_structure_data/150l.cif,A,2.2,T4 LYSOZYME,HYDROLASE(O-GLYCOSYL),Enterobacteria phage T4
+1FQI,1,1FQI_1,protein_structure_data/1fqi.cif,A,1.94,REGULATOR OF G-PROTEIN SIGNALING 9,SIGNALING PROTEIN,Bos taurus
+1FC3,1,1FC3_1,protein_structure_data/1fc3.cif,A,2.0,SPO0A,SIGNALING PROTEIN,Geobacillus stearothermophilus
+11NQ,1,11NQ_1,protein_structure_data/11nq.cif,A,1.22,RNA-directed RNA polymerase L,HYDROLASE,Orthonairovirus songlingense
+1GTA,1,1GTA_1,protein_structure_data/1gta.cif,A,2.4,GLUTATHIONE S-TRANSFERASE,GLUTATHIONE TRANSFERASE,Schistosoma japonicum
+10PX,4,10PX_4,protein_structure_data/10px.cif,1E,2.45,50S ribosomal protein L3,RIBOSOME,Thermus thermophilus HB8
+1JG1,1,1JG1_1,protein_structure_data/1jg1.cif,A,1.2,protein-L-isoaspartate O-methyltransferase,TRANSFERASE,Pyrococcus furiosus
+1KZL,1,1KZL_1,protein_structure_data/1kzl.cif,A,2.1,Riboflavin Synthase,TRANSFERASE,Schizosaccharomyces pombe
+1JSD,2,1JSD_2,protein_structure_data/1jsd.cif,B,1.8,HAEMAGGLUTININ (HA2 CHAIN),VIRAL PROTEIN,Influenza A virus (A/swine/Hong Kong/9/98(H9N2))
+1HJZ,1,1HJZ_1,protein_structure_data/1hjz.cif,A,1.7,HYPOTHETICAL PROTEIN AF1521,MACRO_H2A DOMAIN/HYDROLASE,ARCHAEOGLOBUS FULGIDUS
+1FZQ,1,1FZQ_1,protein_structure_data/1fzq.cif,A,1.7,ADP-RIBOSYLATION FACTOR-LIKE PROTEIN 3,SIGNALING PROTEIN,Mus musculus
+1JJ2,17,1JJ2_17,protein_structure_data/1jj2.cif,O,2.4,RIBOSOMAL PROTEIN L19E,RIBOSOME,Haloarcula marismortui
+1BOZ,1,1BOZ_1,protein_structure_data/1boz.cif,A,2.1,PROTEIN (DIHYDROFOLATE REDUCTASE),OXIDOREDUCTASE,Homo sapiens
+1EPA,1,1EPA_1,protein_structure_data/1epa.cif,B,2.1,EPIDIDYMAL RETINOIC ACID-BINDING PROTEIN,RETINOIC ACID-BINDING PROTEIN,Rattus norvegicus
+1F7D,1,1F7D_1,protein_structure_data/1f7d.cif,A,1.4,POL POLYPROTEIN,"Viral protein, hydrolase",Feline immunodeficiency virus
+1BJM,1,1BJM_1,protein_structure_data/1bjm.cif,A,2.2,LOC - LAMBDA 1 TYPE LIGHT-CHAIN DIMER,IMMUNOGLOBULIN,Homo sapiens
+1G7K,1,1G7K_1,protein_structure_data/1g7k.cif,A,2.0,FLUORESCENT PROTEIN FP583,LUMINESCENT PROTEIN,Discosoma sp.
+1ACB,1,1ACB_1,protein_structure_data/1acb.cif,E,2.0,ALPHA-CHYMOTRYPSIN,HYDROLASE/HYDROLASE INHIBITOR,Bos taurus
+1G81,1,1G81_1,protein_structure_data/1g81.cif,A,1.71,CHORISMATE LYASE,LYASE,Escherichia coli
+1A0F,1,1A0F_1,protein_structure_data/1a0f.cif,A,2.1,GLUTATHIONE S-TRANSFERASE,TRANSFERASE,Escherichia coli K12
+11GM,1,11GM_1,protein_structure_data/11gm.cif,A,1.84,Stimulator of interferon genes protein,IMMUNE SYSTEM,Mus musculus
+1AM9,3,1AM9_3,protein_structure_data/1am9.cif,C,2.3,PROTEIN (STEROL REGULATORY ELEMENT BINDING PROTEIN 1A),TRANSCRIPTION/DNA,Homo sapiens
+1DCF,1,1DCF_1,protein_structure_data/1dcf.cif,A,2.5,ETR1 PROTEIN,TRANSFERASE,Arabidopsis thaliana
+1EQY,1,1EQY_1,protein_structure_data/1eqy.cif,S,2.3,GELSOLIN,CONTRACTILE PROTEIN,Homo sapiens
+1AD2,1,1AD2_1,protein_structure_data/1ad2.cif,A,1.9,RIBOSOMAL PROTEIN L1,RIBOSOMAL PROTEIN,Thermus thermophilus
+1AR5,1,1AR5_1,protein_structure_data/1ar5.cif,A,1.6,SUPEROXIDE DISMUTASE,OXIDOREDUCTASE,Propionibacterium freudenreichii subsp. shermanii
+1BJF,1,1BJF_1,protein_structure_data/1bjf.cif,A,2.4,NEUROCALCIN DELTA,CALCIUM-BINDING,Bos taurus
+1D5C,1,1D5C_1,protein_structure_data/1d5c.cif,A,2.3,RAB6 GTPASE,ENDOCYTOSIS/EXOCYTOSIS,Plasmodium falciparum
+1HFE,1,1HFE_1,protein_structure_data/1hfe.cif,S,1.6,PROTEIN (FE-ONLY HYDROGENASE (E.C.1.18.99.1) (SMALLER SUBUNIT)),HYDROGENASE,Desulfovibrio vulgaris subsp. vulgaris str. Hildenborough
+1HO4,1,1HO4_1,protein_structure_data/1ho4.cif,A,2.3,PYRIDOXINE 5'-PHOSPHATE SYNTHASE,BIOSYNTHETIC PROTEIN,Escherichia coli
+1H5B,2,1H5B_2,protein_structure_data/1h5b.cif,B,1.85,MURINE T CELL RECEPTOR (TCR) VALPHA DOMAIN,T CELL RECEPTOR,MUS MUSCULUS
+1A1L,3,1A1L_3,protein_structure_data/1a1l.cif,A,2.3,PROTEIN (ZIF268 ZINC FINGER PEPTIDE),TRANSCRIPTION/DNA,Mus musculus
+1G5C,1,1G5C_1,protein_structure_data/1g5c.cif,A,2.1,BETA-CARBONIC ANHYDRASE,LYASE,Methanothermobacter thermautotrophicus
+1BVV,1,1BVV_1,protein_structure_data/1bvv.cif,A,1.8,"ENDO-1,4-BETA-XYLANASE",HYDROLASE,Bacillus circulans
+1KWI,1,1KWI_1,protein_structure_data/1kwi.cif,A,2.19,Protegrin-3 Precursor,ANTIMICROBIAL PROTEIN,Sus scrofa
+1C9H,1,1C9H_1,protein_structure_data/1c9h.cif,A,2.0,FKBP12.6,IMMUNE SYSTEM,Homo sapiens
+1EZV,5,1EZV_5,protein_structure_data/1ezv.cif,E,2.3,UBIQUINOL-CYTOCHROME C REDUCTASE IRON-SULFUR SUBUNIT,OXIDOREDUCTASE/ELECTRON TRANSPORT,Saccharomyces cerevisiae
+11KP,1,11KP_1,protein_structure_data/11kp.cif,A,1.48,Protection of telomeres homolog 1,DNA BINDING PROTEIN,Caenorhabditis elegans
+1JD1,1,1JD1_1,protein_structure_data/1jd1.cif,A,1.7,HYPOTHETICAL 13.9 KDA PROTEIN IN FCY2-PET117 INTERGENIC REGION,TRANSLATION INHIBITOR,Saccharomyces cerevisiae
+1GMI,1,1GMI_1,protein_structure_data/1gmi.cif,A,1.7,"PROTEIN KINASE C, EPSILON TYPE",KINASE,RATTUS RATTUS
+13JG,1,13JG_1,protein_structure_data/13jg.cif,A,1.52,Chaperone protein DnaK,CHAPERONE,Escherichia coli
+1A7S,1,1A7S_1,protein_structure_data/1a7s.cif,A,1.12,HEPARIN BINDING PROTEIN,SERINE PROTEASE HOMOLOG,Homo sapiens
+1A5K,1,1A5K_1,protein_structure_data/1a5k.cif,A,2.2,UREASE (GAMMA SUBUNIT),HYDROLASE,Klebsiella aerogenes
+1DLY,1,1DLY_1,protein_structure_data/1dly.cif,A,1.8,HEMOGLOBIN,OXYGEN STORAGE/TRANSPORT,Chlamydomonas eugametos
+1KFU,2,1KFU_2,protein_structure_data/1kfu.cif,S,2.5,M-CALPAIN SMALL SUBUNIT,HYDROLASE,Homo sapiens
+1KY6,1,1KY6_1,protein_structure_data/1ky6.cif,A,2.0,ALPHA-ADAPTIN C,ENDOCYTOSIS/EXOCYTOSIS,Mus musculus
+1IGP,1,1IGP_1,protein_structure_data/1igp.cif,A,2.2,INORGANIC PYROPHOSPHATASE,ACID ANHYDRIDE HYDROLASE,Escherichia coli
+1DS7,1,1DS7_1,protein_structure_data/1ds7.cif,A,2.06,FMN-DEPENDENT NITROREDUCTASE,OXIDOREDUCTASE,Escherichia coli
+1C81,1,1C81_1,protein_structure_data/1c81.cif,A,2.5,"FRUCTOSE-2,6-BISPHOSPHATASE",HYDROLASE,Rattus norvegicus
+1HDM,2,1HDM_2,protein_structure_data/1hdm.cif,B,2.5,"PROTEIN (CLASS II HISTOCOMPATIBILITY ANTIGEN, M BETA CHAIN)",IMMUNE SYSTEM,Homo sapiens
+10DT,1,10DT_1,protein_structure_data/10dt.cif,A,1.8,Tyrosine-protein kinase Fgr,TRANSFERASE,Homo sapiens
+1BAI,1,1BAI_1,protein_structure_data/1bai.cif,A,2.4,PROTEASE,HYDROLASE/HYDROLASE INHIBITOR,Rous sarcoma virus
+1FJ2,1,1FJ2_1,protein_structure_data/1fj2.cif,A,1.5,PROTEIN (ACYL PROTEIN THIOESTERASE 1),HYDROLASE,Homo sapiens
+1JTK,1,1JTK_1,protein_structure_data/1jtk.cif,A,2.04,cytidine deaminase,HYDROLASE,Bacillus subtilis
+1GR3,1,1GR3_1,protein_structure_data/1gr3.cif,A,2.0,COLLAGEN X,COLLAGEN,HOMO SAPIENS
+1ID2,1,1ID2_1,protein_structure_data/1id2.cif,A,2.15,AMICYANIN,ELECTRON TRANSPORT,Paracoccus versutus
+1L6W,1,1L6W_1,protein_structure_data/1l6w.cif,A,1.93,Fructose-6-phosphate aldolase 1,LYASE,Escherichia coli
+1BI4,2,1BI4_2,protein_structure_data/1bi4.cif,B,2.5,INTEGRASE,DNA INTEGRATION,Human immunodeficiency virus 1
+1CJB,1,1CJB_1,protein_structure_data/1cjb.cif,C,2.0,PROTEIN (HYPOXANTHINE-GUANINE PHOSPHORIBOSYLTRANSFERASE),TRANSFERASE,Plasmodium falciparum
+1A0B,1,1A0B_1,protein_structure_data/1a0b.cif,A,2.06,AEROBIC RESPIRATION CONTROL SENSOR PROTEIN ARCB,HISTIDINE KINASE,Escherichia coli
+1D8L,1,1D8L_1,protein_structure_data/1d8l.cif,A,2.5,PROTEIN (HOLLIDAY JUNCTION DNA HELICASE RUVA),GENE REGULATION,Escherichia coli
+1CWQ,1,1CWQ_1,protein_structure_data/1cwq.cif,A,2.25,"BACTERIORHODOPSIN (""M"" STATE INTERMEDIATE IN COMBINATION WITH GROUND STATE)",ION TRANSPORT,Halobacterium salinarum
+1EUN,1,1EUN_1,protein_structure_data/1eun.cif,A,2.0,KDPG ALDOLASE,LYASE,Escherichia coli

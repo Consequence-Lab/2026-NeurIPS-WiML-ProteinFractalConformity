@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use the code, data, or findings from this repository, please cite the accompanying paper."
+title: "Multiscale Fractal Features Detect Controlled Hinge Perturbations in Protein Structures: Supplemental Materials"
+type: software
+authors:
+  - family-names: Pope
+    given-names: Tia
+    affiliation: "North Carolina A&T State University"
+repository-code: "https://github.com/Consequence-Lab/2026-NeurIPS-WiML-ProteinFractalConformity"
+keywords:
+  - protein structures
+  - fractal analysis
+  - multiscale features
+  - structural conformity
+  - computational biology
+  - structural quality assessment
+preferred-citation:
+  type: conference-paper
+  title: "Multiscale Fractal Features Detect Controlled Hinge Perturbations in Protein Structures"
+  authors:
+    - family-names: Pope
+      given-names: Tia
+      affiliation: "North Carolina A&T State University"
+  year: 2026
+  conference:
+    name: "Women in Machine Learning (WiML) Workshop at NeurIPS 2026"
+    location: "Atlanta, Georgia, USA"
+  url: "https://openreview.net/forum?id=vKMYasNRzj"
