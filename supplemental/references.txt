@@ -1,0 +1,9 @@
+Numbered reference links from the accepted manuscript
+
+[1] https://doi.org/10.1038/s41467-022-32007-7
+[2] https://doi.org/10.1038/s41586-021-03819-2
+[3] https://doi.org/10.1093/bioinformatics/btq662
+[4] https://doi.org/10.1103/PhysRevE.71.011912
+[5] https://doi.org/10.1016/j.jmb.2020.11.003
+[6] https://www.rcsb.org/docs/grouping-structures/sequence-based-clustering
+[7] https://academic.oup.com/bioinformatics/article/25/11/1422/330687
